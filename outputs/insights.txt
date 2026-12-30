@@ -1,0 +1,40 @@
+
+SALES DATA ANALYSIS REPORT
+==========================
+
+Dataset: Synthetic Sales Data
+
+Total Orders: 1,500
+Total Revenue: INR 39,490,675.10
+Total Profit: INR 12,256,860.44
+Average Order Revenue: INR 26,327.12
+Average Rating: 3.52/5
+
+KEY OBSERVATIONS
+
+1. Highest revenue category:
+   Electronics
+
+2. Lowest revenue category:
+   Groceries
+
+3. Highest revenue city:
+   Chennai
+
+4. Best performing month:
+   April 2026
+
+5. Revenue-Profit correlation:
+   0.94
+
+6. Overall profit margin:
+   31.04%
+
+CONCLUSION
+
+The analysis identifies sales patterns,
+category performance, regional performance,
+and relationships between numerical variables.
+
+These findings describe synthetic data,
+not actual business performance.
